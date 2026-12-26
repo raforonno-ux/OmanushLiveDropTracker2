@@ -1,6 +1,7 @@
 
 package com.omanush.livedrop;
-
+import com.google.mlkit.vision.text.latin.TextRecognizerOptions;
+import com.google.mlkit.vision.text.*;
 import android.app.*;
 import android.content.*;
 import android.graphics.*;
